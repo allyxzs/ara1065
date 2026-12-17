@@ -1,0 +1,15 @@
+{
+  "name": "ara1065-public-transport-monitor",
+  "version": "1.0.0",
+  "description": "Public Transport Monitor (Monitor de Transporte Público): local line board — punctuality, occupancy, headway vs target, incidents, status and alerts per line. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}

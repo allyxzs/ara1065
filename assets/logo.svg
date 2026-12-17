@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 1065 Public Transport Monitor logo">
+  <rect width="240" height="240" rx="52" fill="#0b0d12"/>
+  <rect x="34" y="34" width="172" height="172" rx="38" fill="#ffd23f"/>
+  <rect x="58" y="112" width="124" height="14" rx="7" fill="#151310"/>
+  <circle cx="74" cy="119" r="21" fill="#151310"/>
+  <circle cx="120" cy="119" r="21" fill="#151310"/>
+  <circle cx="166" cy="119" r="21" fill="#ff4d5e"/>
+  <circle cx="74" cy="119" r="8" fill="#ffd23f"/>
+  <circle cx="120" cy="119" r="8" fill="#ffd23f"/>
+  <circle cx="166" cy="119" r="8" fill="#fff"/>
+  <rect x="58" y="66" width="72" height="16" rx="8" fill="#151310"/>
+  <rect x="58" y="158" width="98" height="13" rx="6.5" fill="#151310" opacity="0.55"/>
+</svg>
